@@ -1,0 +1,19 @@
+# Student data never belongs here (see DATA-POLICY.md in the private cogs1 repo).
+# These patterns catch the usual suspects. They are a safety net, not the policy.
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.numbers
+private/
+**/gradebook*
+**/grades*
+**/roster*
+**/*canvas*export*
+**/submissions/
+
+# Quarto build output (the site is built by GitHub Actions)
+.quarto/
+_site/
+*_files/
+.DS_Store
