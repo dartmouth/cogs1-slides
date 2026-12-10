@@ -1,0 +1,10 @@
+---
+title: "COGS 1: Introduction to Cognitive Science"
+subtitle: "Lecture slides"
+---
+
+Slides for COGS 1 at Dartmouth. Open a deck below. Press `F` for full screen and `?` for keyboard shortcuts.
+
+## Lectures
+
+- [Template deck](lectures/00-template.qmd)

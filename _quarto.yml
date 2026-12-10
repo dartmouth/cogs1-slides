@@ -1,0 +1,10 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "COGS 1: Introduction to Cognitive Science"
+
+format:
+  html:
+    theme: cosmo
