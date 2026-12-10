@@ -1,0 +1,7 @@
+# Applies to every deck in lectures/
+format:
+  revealjs:
+    slide-number: true
+    preview-links: auto
+    footer: "COGS 1 · Dartmouth"
+    theme: default

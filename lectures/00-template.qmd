@@ -1,0 +1,51 @@
+---
+title: "Template deck"
+subtitle: "Copy this file to start a new lecture"
+---
+
+## A plain slide
+
+- Each `##` heading starts a new slide.
+- Bullets, **bold**, *italics* and `code` are written in Markdown.
+
+## Two columns
+
+:::: {.columns}
+::: {.column width="50%"}
+Text on the left.
+:::
+::: {.column width="50%"}
+Text on the right.
+:::
+::::
+
+## A figure with its credit
+
+<!-- Put images in lectures/images/. Every figure that isn't yours needs a credit. -->
+
+Replace this with `![](images/your-figure.png){width="70%"}`.
+
+[Source: Author (Year), *Journal*. License.]{.aside}
+
+## Revealing points one at a time
+
+::: {.incremental}
+- First point
+- Second point
+:::
+
+## Math
+
+The probability of a hypothesis given the data:
+
+$$
+P(h \mid d) = \frac{P(d \mid h)\,P(h)}{P(d)}
+$$
+
+## Speaker notes
+
+Press `S` to open the speaker view.
+
+::: {.notes}
+Speaker notes go here. They are PUBLIC: anyone can press S on the published page and read them.
+:::
